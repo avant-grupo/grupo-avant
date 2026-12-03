@@ -63,3 +63,11 @@ O roteiro passou a ser escrito em três etapas: história, oralidade e decupagem
 A bancada ganhou variações de gancho sobre um corpo fixo e prévia de voz da copy modelada. A conferência automática agora aponta a fala de pagamento que perdeu a condição da oferta.
 
 Antes do merge, quatro modelos revisaram a mudança em nove rodadas, até nota 9. O [PR #43](https://github.com/avant-grupo/creator-studio/pull/43) foi publicado e conferido na bancada em produção, sem nova geração paga.
+
+## Custo de IA por vídeo, publicado em 01/12/2026
+
+A lista de vídeos em preparo da Produção mostra o custo de IA de cada vídeo e o total gasto, com o mesmo valor do cabeçalho da bancada. Os preços das gerações passaram a ficar salvos no Studio. [PR #64](https://github.com/avant-grupo/creator-studio/pull/64).
+
+## Métodos de vídeo da X1 no Studio, publicado em 02/12/2026
+
+A Produção ganhou a aba B-roll, uma biblioteca de clipes da empresa que entram no vídeo narrado e no editor, em tela cheia ou em tela dupla, com uma força de Leve a Máxima para a frequência. O vídeo do método passou a trocar palavras sem gerar o take de novo e a conferir o vídeo final contra o roteiro. O editor exporta o pacote de entrega com o código da versão, e a aba Anúncios compara as versões de cada peça pelos números lidos do Painel X1 Yuri. [PR #65](https://github.com/avant-grupo/creator-studio/pull/65) e [PR #105 do avant-bi](https://github.com/avant-grupo/avant-bi/pull/105).

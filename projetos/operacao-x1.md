@@ -1,6 +1,22 @@
 # Evolução da Operação X1
 
-Contexto atualizado em 2026-11-25.
+Contexto atualizado em 2026-12-03.
+
+## Teste de pagamento depois da receita no 7891, 03/12/2026
+
+Publicado no atendimento do 7891 um teste A/B para quem recebe a receita e não conclui o pagamento. Metade dos leads de anúncio recebe a receita com as quantidades reservadas para depois da contribuição. Esse grupo também recebe um lembrete mais cedo, em áudio de uma assistente, e a receita completa após o pagamento confirmado. A outra metade segue o atendimento anterior. Depois do áudio da assistente, a conversa e os lembretes de pagamento continuam na voz dela, com um agente de atendimento próprio. Os cenários simulados passaram no fluxo publicado e o teste em conversa real foi feito no WhatsApp de teste. O teste mostrou que, quando o agente pedia o reenvio da receita ao começar, a resposta seguinte ao lead não saía; a correção vale para todos os leads e foi publicada no mesmo dia. A medição de conversão, prevista para dois dias, está pendente.
+
+## Publicação do funil com entrega por imagem, 29/11/2026
+
+O ABCD do 7891 foi publicado e relido no ROI Chat depois de 24 jornadas no WhatsApp de teste. Os testes cobriram os quatro braços, a receita grátis, a chave Pix e o reenvio da mesma imagem, com aprovação dos comprovantes em ambiente isolado. Falta conferir a entrada pelos anúncios finais do lote.
+
+## Entrega por imagem na X1 Yuri, 28/11/2026
+
+O backend da X1 Yuri foi publicado com a confirmação da entrega do kit na última imagem e proteção contra reenvio ao repetir o comprovante. O rascunho do funil que varia a receita conforme o anúncio passou por testes de roteamento e simulações locais de pagamento. A publicação do funil depende da homologação em um contato de teste. [Correção no painel](https://github.com/avant-grupo/avant-bi/pull/75)
+
+## Triagem de comprovante enviado por foto, 26/11/2026
+
+O atendimento da operação principal passou a encaminhar possíveis comprovantes enviados por foto, em conversas sem contexto do funil, para a fila de conferência da equipe. O caminho foi publicado e verificado com um comprovante real. Fotos comuns são classificadas à parte. A fila é protegida pela rotina de conclusão automática e o registro da compra depende da conferência do pagamento.
 
 ## Limpeza automática de conversas inativas nas duas operações, 25/11/2026
 

@@ -94,3 +94,25 @@ No mesmo dia, o [PR #52](https://github.com/avant-grupo/avant-bi/pull/52) passou
 Publicada pelo [PR #70](https://github.com/avant-grupo/avant-bi/pull/70) (commit `0f345c36`) a tela dedicada **Criativos** (`/criativos`, `id: "criativos"`), disponível na seleção de telas por perfil da Central. Perfis liberados apenas para essa tela acessam o Gerenciador de criativos (com alternância entre atribuição da Meta e dados dos pedidos e filtro por conta), sem abrir o dashboard geral, Retorno por campanha, Resumo da conta/MER, Conferência, custos ou demais abas. Catálogo em `/api/auth/central/telas`, deploy saudável e tela autenticada conferidos em produção.
 
 Na mesma data, a leitura diária do Google Ads no bloco Google do Retorno por campanha foi conferida ativa em produção (gasto diário por campanha carregado até 22/11/2026), superando o estado "Ainda inativo" registrado em 11/11/2026.
+
+## Telas do criador de conteúdo, publicadas em 26/11/2026
+
+Publicadas pelo [PR #74](https://github.com/avant-grupo/avant-bi/pull/74) (commit `b2ff2d2`) duas telas para criadores de conteúdo, no grupo **Criador** da seleção de telas: **Vendas do criador** (pedidos pagos e aguardando pagamento que vieram do link do criador, com a comissão sobre o que foi pago) e **Carrinhos do criador** (carrinhos abandonados do link, sem contato do cliente). O criador é cadastrado em Atendentes com o tipo Criador e reconhecido pelo cupom, pelas ofertas do checkout próprio ou pela UTM da página dele; fica fora da comissão por faixa dos vendedores.
+
+## Taxa do checkout próprio, publicada em 30/11/2026
+
+Publicado pelo [PR #76](https://github.com/avant-grupo/avant-bi/pull/76) (commit `fcd87b6`): os pedidos do checkout próprio da X1, que entram na dash junto dos da Yampi, passam a ter a taxa de plataforma informada pelo financeiro, no lugar da taxa da Yampi. As taxas de parcela, pix e boleto continuam as mesmas. Viabilidade e DRE usam a regra nova desde o primeiro pedido desse checkout.
+
+## Tela Criadores para administradores, publicada em 01/12/2026
+
+Publicada pelo [PR #89](https://github.com/avant-grupo/avant-bi/pull/89) (commit `9b79526`) a tela **Criadores** (`/criadores`), para administradores. Ela lista cada criador de conteúdo com cupom, faturamento pago, base e comissão, pedidos pagos e aguardando pagamento, com total do período e os pedidos de cada um. Usa a mesma regra da tela do próprio criador.
+
+A comissão de criador passou a entrar como custo ("Comissão de Criadores") na DRE, na Viabilidade e no lucro da Página Principal, contando pedidos a partir de 26/11/2026. Publicado no mesmo dia pelo [PR #91](https://github.com/avant-grupo/avant-bi/pull/91).
+
+## Todas as contas de anúncio no Investimento, 01/12/2026
+
+Investimento, DRE e Viabilidade passaram a somar todas as contas de anúncio da GomaPet que a integração lê, não só uma conta por vaga. Conta nova que o gestor de tráfego liberar para a integração na BM entra sozinha. O imposto segue a moeda da conta (real ou dólar), e cada conta tem extrato próprio na Viabilidade. Antes de publicar, as campanhas de todas as contas foram conferidas como sendo da GomaPet. Publicado pelo [PR #92](https://github.com/avant-grupo/avant-bi/pull/92) e conferido em produção.
+
+## Estoque próprio comparado com a logística, 02/12/2026
+
+Publicado: a tela Estoque mantém a conta própria dos potes (saldo de partida, entradas lançadas por quem audita a nota e saídas pelos pedidos pagos) e mostra ao lado o saldo lido da logística terceirizada. A aba Alertas avisa quando os dois não batem, quando um produto vai acabar antes do prazo de reposição e quando a logística baixou um produto diferente do vendido.

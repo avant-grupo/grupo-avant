@@ -57,3 +57,7 @@ Os resumos programados de uma operação e um resumo diário individual tinham p
 ## Contratos publicados, 16/11/2026
 
 Gestão > Contratos guarda, por empresa, os dados de quem trabalha com o grupo e o contrato assinado, com busca e filtros por vigência. Só administradores da empresa ou do grupo veem a aba. Publicado e conferido online com cadastro, envio do arquivo e remoção de um registro de teste. [Central #25](https://github.com/avant-grupo/central/pull/25).
+
+## Perfil que abre direto no Dashboard BI, publicado em 30/11/2026
+
+Um perfil de acesso com a tela do dashboard pode levar quem o tem direto para o Dashboard BI, ao criar a senha pelo convite e a cada login, sem passar pela Central. A opção foi ligada para as criadoras de conteúdo da GomaPet. Administradores e demandantes continuam entrando pela Gestão.
