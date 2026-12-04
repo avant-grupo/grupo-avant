@@ -100,6 +100,10 @@ Em 2026-11-07, depois de uma revalidação leve no código, os itens abaixo vira
 - BL-055: central #12
 - BL-056: central #13
 
+## Andamento depois do levantamento
+
+- BL-002: em 03/12/2026 a primeira etapa do CRM entrou no BI GomaPet, com bloqueio de oferta na lista de recontato e peso do pet na duração do pote. As demais etapas ainda não começaram. [Resumo no BI GomaPet](../produtos/gomapet-bi.md).
+
 ## Próxima etapa
 
 Conferir o estado atual, procurar issues existentes e preparar critérios de aceite para os itens de implementação. A criação de issues e a definição de prioridades são uma etapa posterior. Seguir [o fluxo de demandas](../processos/demandas.md) e [o mapa de produtos](../produtos/README.md).

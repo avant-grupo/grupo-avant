@@ -116,3 +116,13 @@ Investimento, DRE e Viabilidade passaram a somar todas as contas de anúncio da 
 ## Estoque próprio comparado com a logística, 02/12/2026
 
 Publicado: a tela Estoque mantém a conta própria dos potes (saldo de partida, entradas lançadas por quem audita a nota e saídas pelos pedidos pagos) e mostra ao lado o saldo lido da logística terceirizada. A aba Alertas avisa quando os dois não batem, quando um produto vai acabar antes do prazo de reposição e quando a logística baixou um produto diferente do vendido.
+
+## CRM: bloqueio de oferta e peso do pet, 03/12/2026
+
+Em 03/12 chegou o documento "CRM GomaPET · ficha única", da M&T, com quatro etapas. A primeira foi publicada e conferida em produção no mesmo dia: de hora em hora, o BI lê as etiquetas de bloqueio dos dois números da GomaPet na HumaniAI e tira esses clientes da lista de recontato dos vendedores. A ficha do cliente mostra se ele pode receber oferta e, quando não pode, o motivo. É só leitura: a pedido da M&T, nada é gravado na HumaniAI enquanto a leitura está em teste. PRs [#114](https://github.com/avant-grupo/avant-bi/pull/114) a [#117](https://github.com/avant-grupo/avant-bi/pull/117).
+
+Também em 03/12, o robô de oferta da HumaniAI passou a guardar o peso do pet num campo do contato (`peso_pet`), sem mudar nada do que o cliente vê. O BI usa esse peso para calcular quanto dura cada pote de 30 gominhas: 30 dias para pet de até 15 kg ou sem peso, 15 dias acima de 15 kg. O peso digitado na ficha vale mais que o do robô. Publicado pelo [PR #118](https://github.com/avant-grupo/avant-bi/pull/118) (merge `9979901`).
+
+A oferta disparada em 02/12 foi cruzada com as etiquetas de bloqueio. O público do disparo não excluía algumas delas (caso sensível, sintoma e reembolso). Como a HumaniAI guarda um contato por telefone, a etiqueta vale para os dois números. Recomendação: todo lote de disparo deve excluir todas as etiquetas de bloqueio.
+
+As outras etapas do documento (funil e disparos, satisfação e acompanhamento do D1 ao D90) ainda não começaram.
