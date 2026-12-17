@@ -1,6 +1,10 @@
 # Geração de conteúdo UGC
 
-Contexto atualizado em 2026-11-26.
+Contexto atualizado em 2026-12-04.
+
+## Clipes com texto na tela, 04/12/2026
+
+O Creator Studio passou a aceitar referências em que as ações e as frases na tela contam a história. O Gemini 3.8 Flash assiste a cada clipe com áudio e depois ao vídeo inteiro. O roteiro mantém a ação de cada tomada e leva ao editor os textos que atravessam cortes ou aparecem juntos. O motor e a orientação da tela "Modelar um vídeo" foram publicados em 04/12. [Publicação do motor](https://github.com/avant-grupo/creator-studio/pull/74) · [Orientação na tela de envio](https://github.com/avant-grupo/creator-studio/pull/75).
 
 ## Método de copy da aula do Derick Carneiro, 26/11/2026
 
