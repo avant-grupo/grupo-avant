@@ -1,10 +1,98 @@
 # Evolução da Operação X1
 
-Contexto atualizado em 2026-12-03.
+Contexto atualizado em 2026-12-17.
+
+## Pagamento após a entrega, 17/12/2026
+
+A equipe corrigiu o atendimento do 9367 no Brasil e na Argentina. O fluxo informa os dados de pagamento e os valores após a entrega. A agente aguarda uma nova mensagem do cliente antes de interpretar outra resposta. Na Argentina, o alias sai em mensagem separada para facilitar a cópia. A equipe conferiu no WhatsApp a sequência com o áudio, os dados bancários, o alias e as duas opções de pagamento com pedido de comprovante.
+
+## Avaliação do atendimento, 16/12/2026
+
+Em 16/12, a equipe testou com dados fictícios a cópia do histórico de atendimento. O receptor reconheceu registros repetidos e retomou o processamento após uma interrupção simulada. A coleta no canal real ainda precisa de validação.
+
+A equipe testou em ambiente isolado um motor que investiga interrupções, procura melhorias e revisa as conclusões de forma independente. Ele identificou uma regra que interrompia o avanço de clientes e retomou a leitura sem duplicar registros. Em 16/12, a leitura direta confirmou respostas ausentes do painel em uma amostra. O motor continua em teste. O histórico detalhado confirmou o recebimento de parte das respostas. A amostra não continha encaminhamentos identificados para verificar o atendimento humano. A conciliação da margem segue pendente.
+
+## V3E com acesso corporativo, 16/12/2026
+
+A equipe publicou o painel do V3E e conferiu o acesso aos indicadores da operação brasileira. O laboratório continua separado, com exemplos de agrupamento de mensagens e acompanhamento de entregas. O painel ainda não recebe conversas de clientes. Os funis atuais seguem responsáveis pelo atendimento.
+
+## Respostas e meios de pagamento, 16/12/2026
+
+A cobrança passou a considerar mensagens e áudios longos sem cortar o final da resposta. Nos dois canais, uma suspensão anterior deixou de repetir o aviso de recusa. No México, após a oferta de pagamento em dinheiro, o cliente pode pedir OXXO indicando o valor em linguagem natural. A equipe conferiu as versões publicadas.
+
+## Retomada da entrega por país, 16/12/2026
+
+A equipe publicou e conferiu três entradas manuais para retomar conversas interrompidas no Brasil, na Argentina e no México. Cada entrada encaminha o contato para a entrega e o pagamento do país sem repetir a apresentação. A primeira entrega real de cada país ainda precisa de conferência.
+
+## Aceite da oferta inicial, 16/12/2026
+
+No atendimento de retratos em espanhol, a pergunta inicial e os três recontatos agora aceitam respostas em linguagem livre. A equipe conferiu no fluxo publicado que as dúvidas comuns seguem para a coleta de dados e que recusas, pedidos de parada e relatos de pagamento mantêm tratamento separado.
+
+A equipe corrigiu e conferiu no ar a leitura das respostas à oferta em português e espanhol. Quando o classificador termina sem decisão, o fluxo pode pedir uma única confirmação dentro da janela de atendimento. As entradas manuais continuam exigindo aceite para liberar a entrega.
+
+Os dois canais de vendas passaram a aceitar respostas positivas em linguagem livre sem exigir uma frase específica. A equipe conferiu a mudança nos fluxos publicados. A recuperação das conversas que já haviam parado e a medição do efeito nas vendas seguem em andamento.
+
+## Abertura de conversas na GomaPet, 16/12/2026
+
+A equipe corrigiu a abertura duplicada em conversas de anúncio que chegam sem o identificador do clique. O fluxo publicado passou nos testes de entrada e a equipe acompanha os próximos casos reais.
+
+## Continuidade das conversas no Goma Low, 16/12/2026
+
+A equipe publicou ajustes para reconhecer respostas em linguagem natural e manter a etapa da conversa quando a pessoa demora a responder. O atendimento reconhece a leitura dos cinco guias e registra o valor efetivo dos pagamentos arredondados aceitos. A equipe retomou conversas interrompidas e conferiu os registros de compra para evitar duplicações.
+
+## Atendimento após a compra na GomaPet, 16/12/2026
+
+Nos dois caminhos do Goma Low, quem já pagou pode agradecer sem receber outra oferta. Dúvidas ficam para a equipe. Um novo anúncio ainda abre o atendimento correspondente. O fluxo aplica a etiqueta de comprador após a confirmação do pagamento. A equipe conferiu as mudanças publicadas e acompanha os próximos atendimentos.
+
+A equipe ativou a conferência das primeiras conversas após cada publicação de funil. A verificação acompanha até dez contatos por caminho durante 24 horas. A primeira leitura terminou sem alerta e a amostra segue aberta.
+
+## Planejamento da integração do painel, 15/12/2026
+
+A reformulação inclui desde o início a preparação dos indicadores antes da consulta e a atualização da tela sem recarregar. A primeira entrega deve comprovar o tempo de abertura, informar até quando cada fonte está completa e recuperar a leitura após uma interrupção.
+
+O plano mantém a gestão de campanhas dentro do painel e usa o Avantrack como fonte dos indicadores. A primeira etapa prioriza dados conferidos, atualizados e rápidos para a equipe revisar criativos, investigar quedas, comparar mercados, consultar testes e acompanhar pendências. A proposta inclui um inventário dos ativos de mídia e um histórico de decisões. O assistente começa em modo de consulta com os mesmos dados e permissões de leitura da equipe. A equipe avaliará a gestão manual antes das recomendações automatizadas. A migração depende da conferência por operação.
+
+## Cobranças na Argentina, 14/12/2026
+
+O atendimento argentino passou a distribuir novos contatos entre duas contas de recebimento, com a mesma probabilidade para cada uma. A conta escolhida acompanha o contato nos lembretes e nas ofertas seguintes. A equipe conferiu as duas atribuições no atendimento em produção.
+
+## Entrada por país no atendimento principal, 09/12/2026
+
+O atendimento principal passou a identificar o país antes da primeira mensagem. Brasil, Argentina e México recebem a abertura do país confirmado. Quando a entrada por anúncio chega sem país, o atendimento pergunta. A equipe conferiu entregas nos três países após a publicação. O rastreamento de compras da Argentina e do México ainda depende da validação na Meta.
+
+## Vídeos para comparar a posição no atendimento paralelo, 07/12/2026
+
+A equipe produziu dois vídeos para o fluxo de entrega. No primeiro, a atendente combina a entrega da receita. No segundo, explica as opções de pagamento após o recebimento. A publicação do teste de posição fica para uma próxima etapa.
+
+## Teste de preço de entrada no atendimento principal, 06/12/2026
+
+O atendimento principal passou a comparar quatro preços de entrada em grupos iguais. Cada novo contato elegível mantém o preço sorteado. As conversas anteriores seguem pelo valor combinado. O teste da oferta após a compra continua com seu próprio sorteio. A equipe conferiu os dois caminhos no fluxo publicado e o recebimento de eventos de entrada pelo rastreamento.
+
+Ainda em 06/12, as notas das variações de entrada foram regravadas de forma integral para corrigir a mudança de voz na hora de dizer o preço. A equipe conferiu os arquivos servidos no atendimento publicado.
+
+## Tarefas do atendimento, 06/12/2026
+
+Em 06/12, a atendente do funil paralelo passou a confirmar o pagamento, apresentar a oferta adicional e acompanhar quem volta depois da compra. A equipe conferiu os caminhos no fluxo publicado e o áudio servido pelo sistema. A antiga oferta de receita de café grátis também saiu do atendimento. Quem chegar por um dos anúncios antigos recebe um aviso de encerramento. Ainda em 06/12, a atendente assumiu o pacote geral, a oferta em que o cliente escolhe a contribuição e a retomada das conversas anteriores. Quem volta continua pelo combinado da sua conversa. A equipe conferiu os três caminhos no fluxo publicado.
+
+A equipe está comparando três formatos de lembrete de pagamento. A abertura do funil curto pago é a mesma para todos os novos contatos elegíveis. Abrir direto em áudio, usar um depoimento e variar o preço de entrada seguem como propostas. A comparação dos kits depende de apurar os pagamentos de cada versão já oferecida. No atendimento principal, está pendente adaptar o conteúdo entregue ao produto do anúncio.
+
+Em 06/12, o atendimento paralelo passou a sortear apenas o formato do recontato. A mensagem escrita, a nota de voz ou o vídeo levam as mesmas palavras nos cinco horários. Cada pessoa permanece no grupo sorteado. O placar compara os pagamentos confirmados em até 48 horas após o primeiro lembrete.
+
+## Aceite da receita no atendimento paralelo, 05/12/2026
+
+A nova atendente passou a abrir a conversa para os novos contatos elegíveis no atendimento paralelo. O cliente confirma o valor antes de receber a receita e faz o Pix depois da entrega. O fluxo encerra a oferta quando o cliente recusa. Os caminhos de aceite e recusa foram conferidos no WhatsApp de teste.
+
+## Pix no atendimento da operação principal, 04/12/2026
+
+O atendimento principal passou a usar a chave Pix da oferta principal também nas cobranças, nas ofertas adicionais e no reenvio de material. A correção foi conferida no fluxo publicado e em simulação. A comparação confirmou os preços, o roteamento e as regras de validação de comprovantes.
+
+## Aba Geral de Vendas na operação principal, 04/12/2026
+
+Publicada a aba Geral de Vendas com faturamento, gasto de anúncios e ROI. A Pagah aparece em destaque com pedidos, faturamento e custos. O cálculo foi conferido em produção, e os valores da Pagah bateram com a Viabilidade no mesmo período. [Dashboards #123](https://github.com/avant-grupo/avant-bi/pull/123)
 
 ## Teste de pagamento depois da receita no 7891, 03/12/2026
 
-Publicado no atendimento do 7891 um teste A/B para quem recebe a receita e não conclui o pagamento. Metade dos leads de anúncio recebe a receita com as quantidades reservadas para depois da contribuição. Esse grupo também recebe um lembrete mais cedo, em áudio de uma assistente, e a receita completa após o pagamento confirmado. A outra metade segue o atendimento anterior. Depois do áudio da assistente, a conversa e os lembretes de pagamento continuam na voz dela, com um agente de atendimento próprio. Os cenários simulados passaram no fluxo publicado e o teste em conversa real foi feito no WhatsApp de teste. O teste mostrou que, quando o agente pedia o reenvio da receita ao começar, a resposta seguinte ao lead não saía; a correção vale para todos os leads e foi publicada no mesmo dia. A medição de conversão, prevista para dois dias, está pendente.
+Publicado no atendimento do 7891 um teste A/B para quem recebe a receita e não conclui o pagamento. Metade dos leads de anúncio recebe a receita com as quantidades reservadas para depois da contribuição. Esse grupo também recebe um lembrete mais cedo, em áudio de uma assistente, e a receita completa após o pagamento confirmado. A outra metade segue o atendimento anterior. Depois do áudio da assistente, a conversa e os lembretes de pagamento continuam na voz dela, com um agente de atendimento próprio. Os cenários simulados passaram no fluxo publicado e o teste em conversa real foi feito no WhatsApp de teste. O teste mostrou que, quando o agente pedia o reenvio da receita ao começar, a resposta seguinte ao lead não saía; a correção vale para todos os leads e foi publicada no mesmo dia. O teste foi ampliado a três grupos no mesmo dia. Em 05/12, após a medição, a receita completa com acompanhamento da assistente passou a todos os novos contatos elegíveis. Os contatos com grupo definido seguiram pelo atendimento já atribuído. A correção de roteamento dos criativos novos também foi publicada e conferida em simulação.
 
 ## Publicação do funil com entrega por imagem, 29/11/2026
 
@@ -112,6 +200,8 @@ Uma terceira conta de anúncios foi vinculada ao rastreamento da X1 Yuri, preser
 Melhorar resultado por oferta, vendas, funil e criativos da operação de atendimento.
 
 ## Estado documentado
+
+Em 08/12, a Central e o gateway de IA foram atualizados para que a Judite distinga saldo insuficiente de limite temporário nos avisos sobre transcrição. Quando o OpenRouter recusa uma transcrição, o gateway encaminha a tentativa para a OpenAI. As versões publicadas foram conferidas em produção.
 
 Em 11/11, foi publicada uma correção no gateway de IA para respeitar o prazo de resposta do atendimento e recuperar chamadas seguras que ficam sem resposta. Testes automatizados, simulação de falhas com o código publicado e primeiras chamadas reais passaram. A medição por uma janela maior e a homologação completa das conversas continuam pendentes.
 
