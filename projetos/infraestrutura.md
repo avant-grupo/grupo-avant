@@ -1,6 +1,6 @@
 # Infraestrutura dos produtos
 
-Contexto preparado em 2026-11-05.
+Contexto atualizado em 2026-12-03.
 
 ## Objetivo
 
@@ -9,6 +9,8 @@ Sustentar publicação, armazenamento, continuidade e integrações dos produtos
 ## Estado documentado
 
 Serviços em operação; manutenção contínua.
+
+Migração da hospedagem em planejamento, com os ambientes em paralelo até a validação dos serviços migrados.
 
 ## Próxima ação e dependências
 
