@@ -61,3 +61,11 @@ Gestão > Contratos guarda, por empresa, os dados de quem trabalha com o grupo e
 ## Perfil que abre direto no Dashboard BI, publicado em 30/11/2026
 
 Um perfil de acesso com a tela do dashboard pode levar quem o tem direto para o Dashboard BI, ao criar a senha pelo convite e a cada login, sem passar pela Central. A opção foi ligada para as criadoras de conteúdo da GomaPet. Administradores e demandantes continuam entrando pela Gestão.
+
+## Judite nos grupos de trabalho, publicada em 10/12/2026
+
+Quando uma pessoa ativa e confirmada da Central adiciona a Judite a um grupo de WhatsApp, ela passa a ler o grupo e cria, atualiza, comenta ou conclui demandas sozinha. Cada ação gera uma linha no grupo, que pode ser desfeita por uma hora. O prazo é dado em horas e define a urgência. Cada pessoa escolhe em Minha conta quais avisos recebe, e os grupos são administrados em Gestão › Secretária › Grupos. O primeiro uso real em grupo ainda não foi observado. [Central #45](https://github.com/avant-grupo/central/pull/45).
+
+## Permissões por ação no tráfego, publicadas em 17/12/2026
+
+Em Gestão › Permissões por ação, o proprietário escolhe quem recebe cada perfil de tráfego: Administrador, Gestor, Operador ou Analista. Ser proprietário não dá acesso ao tráfego: só opera quem tem um perfil, e os pedidos de acesso sem gestor delegado vão ao Administrador da empresa. Cada mudança pede nova confirmação de identidade e fica no histórico. O primeiro uso é a operação 9367, por enquanto só com a consulta de campanhas ligada nos serviços. [Central #61](https://github.com/avant-grupo/central/pull/61).
