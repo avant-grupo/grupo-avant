@@ -126,3 +126,23 @@ Também em 03/12, o robô de oferta da HumaniAI passou a guardar o peso do pet n
 A oferta disparada em 02/12 foi cruzada com as etiquetas de bloqueio. O público do disparo não excluía algumas delas (caso sensível, sintoma e reembolso). Como a HumaniAI guarda um contato por telefone, a etiqueta vale para os dois números. Recomendação: todo lote de disparo deve excluir todas as etiquetas de bloqueio.
 
 As outras etapas do documento (funil e disparos, satisfação e acompanhamento do D1 ao D90) ainda não começaram.
+
+## Isolamento de criadores e canal Criadores, 04/12/2026
+
+Publicado pelo [PR #125](https://github.com/avant-grupo/avant-bi/pull/125) (merge `8ad734d`) e conferido em produção:
+
+- **Separação operacional entre atendentes e criadores:** a tela Atendentes passou a dividir vendedores e criadores de conteúdo em abas próprias; criadores deixaram de aparecer no CRM Recontatar e nos lançamentos manuais de vendedor (Venda Extra, Payt manual e link de dados do cliente), tanto na interface quanto nas rotas do servidor.
+- **Proteção contra dupla comissão e múltiplos códigos:** pedidos com link de vendedor e cupom de criador ficam exclusivamente com o vendedor; cupom e UTM de criador passaram a aceitar múltiplos valores separados por vírgula, preservando o histórico quando um criador troca de código e bloqueando códigos repetidos entre criadores.
+- **Canal Criadores na Composição da receita:** pedidos vindos de links de criadores (`utm_source=creator`) e pedidos sem canal identificado que usam cupom ou oferta de criador passaram a aparecer no canal próprio **Criadores** em Vendas e no filtro de canal, sem retirar pedidos atribuídos a Meta Ads, Google, WhatsApp ou Orgânico.
+
+## Competência mensal no painel das criadoras, 06/12/2026
+
+Minhas vendas abre no mês atual e mostra os pedidos e a comissão de uma competência por vez. Os seletores de mês e ano dão acesso ao histórico e o card de comissão indica o prazo de pagamento. Publicado e conferido no desktop e no celular. [PR #127](https://github.com/avant-grupo/avant-bi/pull/127).
+
+## Comissão de criadores pela campanha do anúncio, 16/12/2026
+
+Desde 16/12/2026, para todos os criadores e sem mudar os dias anteriores, a venda sem cupom de criador também é do criador quando a campanha do anúncio traz o nome dele cadastrado no novo campo **Campanhas de anúncio** em Atendentes. O cupom de outro criador vence, campanha genérica ou que cita mais de um criador não dá a venda a ninguém e cada pedido gera no máximo uma comissão, igual na tela Criadores, no painel do criador, na DRE e na Viabilidade. A Aquisição continua só por cupom e oferta. Publicado e conferido em produção.
+
+## CRM de recontato: pote de 30 gomas e Bafisco pausado, 16/12/2026
+
+O CRM passou a calcular o fim do pote GomaPet Pelo & Derme com 30 gomas, mantendo a adaptação na primeira compra e a dose pelo peso do pet; o Bafisco segue com a duração anterior. Também passou a contar os kits da Yampi gravados sem código de produto. Enquanto o Bafisco está sem estoque, quem comprou só Bafisco sai das filas de recontato e continua na base, no histórico e no suporte; compras com GomaPet seguem na fila. A pausa é uma opção nas Regras do CRM, a desmarcar quando o estoque voltar. A carteira de um vendedor foi redistribuída por sorteio equilibrado entre os demais, com registro de auditoria e sem mexer em vendas passadas ou comissões.
