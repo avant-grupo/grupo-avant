@@ -75,3 +75,11 @@ Publicado em 24/11. Os três agentes passaram a responder por um processo que fi
 ## Claudinhos dividem o que aprendem, 26/11/2026
 
 Publicado em 26/11. Cada Claudinho continua com a memória própria, e agora existe também uma memória da empresa que os três consultam. Um curador lê o que cada agente aprendeu e leva para ela só o que serve a todos: como fazer as rotinas (logar na Meta, conferir criativos do Drive, ranquear ROAS, testar o funil do 7900) e os fatos do negócio, sempre com a origem e a data. Preferências, tarefas e assuntos pessoais de cada sócio ficam fora. Quando duas memórias dizem coisas diferentes, as duas versões ficam registradas lado a lado. A atualização roda toda madrugada, e na hora quando o dono pede que algo valha para todos. Na estreia entraram 19 fichas e 10 rotinas, e o agente do Gustavo passou de 1 para 10 rotinas disponíveis.
+
+## Consultas e validações do Claudinho, 13/12/2026
+
+Publicado em 13/12. O assistente recupera pedidos de métricas entre análises simultâneas e distingue conversão, retorno sobre mídia e retorno líquido. A edição de funis permite conferir o caminho até o bloco. O verificador de criativos compara arquivos e versões de origem quando há recibos disponíveis. A consulta ao Creator Studio ainda depende da liberação de acesso. A preparação diária de campanhas pausadas permanece desligada.
+
+## Retomada de tarefas do Claudinho, 13/12/2026
+
+Publicado em 13/12. Ao pedir que o Claudinho continue uma tarefa cancelada, a nova rodada pode começar na mesma conversa. A tarefa permanece parada até um pedido explícito de retomada. Um novo cancelamento vale mesmo enquanto a rodada espera uma vaga.
