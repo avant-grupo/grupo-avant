@@ -146,3 +146,11 @@ Desde 16/12/2026, para todos os criadores e sem mudar os dias anteriores, a vend
 ## CRM de recontato: pote de 30 gomas e Bafisco pausado, 16/12/2026
 
 O CRM passou a calcular o fim do pote GomaPet Pelo & Derme com 30 gomas, mantendo a adaptação na primeira compra e a dose pelo peso do pet; o Bafisco segue com a duração anterior. Também passou a contar os kits da Yampi gravados sem código de produto. Enquanto o Bafisco está sem estoque, quem comprou só Bafisco sai das filas de recontato e continua na base, no histórico e no suporte; compras com GomaPet seguem na fila. A pausa é uma opção nas Regras do CRM, a desmarcar quando o estoque voltar. A carteira de um vendedor foi redistribuída por sorteio equilibrado entre os demais, com registro de auditoria e sem mexer em vendas passadas ou comissões.
+
+## Loja › Olist e painel mais leve, 19/12/2026
+
+Publicado pelos PRs [#295](https://github.com/avant-grupo/avant-bi/pull/295) e [#289](https://github.com/avant-grupo/avant-bi/pull/289) e conferido em produção:
+
+- **Loja › Olist:** quando uma atualização do sistema corta um envio ou um cancelamento, o admin confere o pedido na Olist e resolve pela tela. "Já está na Olist" vincula o número do pedido de lá, e só aceita o pedido com o mesmo número do e-commerce. "Já cancelado na Olist" limpa a marca quando a Olist mostra o pedido cancelado. Um pedido estornado continua na lista enquanto tiver uma dessas marcas.
+- **Painel:** os números são refeitos quando chega dado novo (pedido, sincronização, gasto de anúncio ou câmbio), não mais a cada minuto. Um bloco montado com uma leitura que falhou é refeito em 30 s. O aviso "Aguardando atualização." aparece depois de 10 min sem atualizar (eram 5).
+- **Atualizações:** a troca da versão no ar leva cerca de 30 s.
